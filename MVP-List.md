@@ -7,5 +7,5 @@
 7. Teams or multi-person DM
 
 BONUS
-8. Search Messages 
-9. Notifications
+1. Search Messages 
+2. Notifications
