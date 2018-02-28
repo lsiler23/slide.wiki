@@ -1,1 +1,6 @@
-Welcome to the slide wiki!
+[MVP List](https://github.com/lsiler23/slide/wiki/MVP-List)
+[Database Schema](https://github.com/lsiler23/slide/wiki/Database-Schema)
+[Routes](https://github.com/lsiler23/slide/wiki/Routes)
+[Sample State](https://github.com/lsiler23/slide/wiki/Sample-State)
+[Component Heirarchy](https://github.com/lsiler23/slide/wiki/Component-Hierarchy)
+[Wireframes](https://github.com/lsiler23/slide/wiki/Wireframes)
