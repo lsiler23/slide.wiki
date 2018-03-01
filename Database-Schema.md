@@ -17,10 +17,6 @@ SCHEMA
   - participant_id, presence: true
   - window_id, presence: true
 
-- Windowchats (join -- BOTH INDEXED):
-  - chat_id, presence: true
-  - window_id, presence: true
-
 - Users (ID INDEXED):
   - email_address, presence: true, uniqueness: true
   - username, presence: true, uniqueness: true
