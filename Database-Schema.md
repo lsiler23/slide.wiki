@@ -1,4 +1,4 @@
-Schema 
+SCHEMA 
 
 - Chats:
   -  author_id, presence: true
@@ -29,3 +29,29 @@ Schema
   - password_digest, presence: true
   - icon_image, optional
       - will be provided a default if no photo
+
+ASSOCIATIONS
+
+- Chat Model:
+  - belongs_to :author
+  - belongs_to :window 
+
+- User Model:
+  - has_many :chats
+  - has_many :created_windows
+  - has_many :participations
+  - has_many :windows,
+    - through: :participations,
+    - source: :window 
+  
+- Window Model:
+  - belongs_to :creator
+  - has_many: participations
+  - has_many :participants,
+    - through: :participations,
+    - source: :participant
+  - has_many :chats
+
+- Participation Model: 
+  - belongs_to :participant
+  - belongs_to :window
