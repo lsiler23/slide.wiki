@@ -2,6 +2,7 @@ Schema
 
 - Chats:
   -  author_id, presence: true
+  -  window_id, presence: true
   -  body, string, presence: true
 
 - Windows (CREATOR_ID INDEXED):
