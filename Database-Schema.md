@@ -24,7 +24,7 @@ SCHEMA
   - session_token, presence: true
   - password_digest, presence: true
   - icon_image, optional
-      - will be provided a default if no photo
+      - will be provided a default if no photo_
 
 ASSOCIATIONS
 
