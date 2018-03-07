@@ -2,13 +2,13 @@
    - EOD 3/06
 ## 2. New account creation, login, and guest/demo login (2 days)
    - EOD 3/08
-## 3. Live chat (3 days)
+## 3. Channels (2 days)
+   - EOD 3/10
+## 4. Direct Message (1 day)
    - EOD 3/11
-## 4. Channels (2 days)
-   - EOD 3/13
-## 6. Direct Message (1 day)
+## 5. Live Chat (3 days)
    - EOD 3/14
-## 7. Teams or multi-person DM (1 days)
+## 6. Teams or multi-person DM (1 day)
    - EOD 3/15
 
 BONUS
